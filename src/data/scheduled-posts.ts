@@ -6,31 +6,6 @@ import { BlogPost } from "./posts";
  */
 export const scheduledPosts: BlogPost[] = [
   {
-    slug: "migrating-spreadsheets-to-quickbase",
-    title: "Migrating Spreadsheets to QuickBase Without Losing the History That Matters",
-    date: "2026-11-26",
-    author: "Samir Agrawal",
-    category: "QuickBase",
-    image: "/blog/blog-qb-reports.jpg",
-    excerpt:
-      "A spreadsheet migration fails when you copy columns instead of modeling the business. Here is a safer way to move history into QuickBase.",
-    content: `
-<p>Copy-paste is not a migration. If you dump every Excel column into one QuickBase table, you recreate the spreadsheet with extra steps — plus a false sense of progress.</p>
-<p>A real <strong>spreadsheet to QuickBase migration</strong> starts with the entities and relationships, then decides which history is worth bringing along.</p>
-<h2>Do Not Migrate Noise</h2>
-<p>Old drafts, personal color-coding, and abandoned tabs do not belong in production. Keep an archive export if you need legal history. Load into QuickBase only what the new process will use: active records, open jobs, current vendors, and enough closed history to make reports honest.</p>
-<h2>Clean Keys Before You Load</h2>
-<p>Duplicate customer names, missing IDs, and "see comments" fields will poison lookups. Standardize names, assign stable keys, and split combined cells (address + contact + notes in one column is a trap). The load is the easy part once the keys are trustworthy.</p>
-<h2>Run Parallel Briefly — Then Cut Over</h2>
-<p>A short dual-run lets the team compare queues. A long dual-run guarantees the spreadsheet wins. Pick a cutover date, freeze the old file as read-only, and staff the first week of questions. Migration is a change-management project wearing a data hat.</p>
-<h2>Validate With the Reports People Already Argue About</h2>
-<p>If leadership currently fights over "open jobs this week," that report is your acceptance test. Match counts, then match exceptions. Do not declare success because the import finished without an error.</p>
-<h2>Agrasen Technologies Handles the Model and the Move</h2>
-<p>We map tables first, then migrate the history that the new QuickBase app actually needs. If you are staring at a workbook that grew for years, <a href="/services/quickbase-development">read how we build QuickBase applications</a> or <a href="/contact">get a free 30-minute review</a>.</p>
-<p>Bring the history that teaches. Leave the clutter that only the old file understood.</p>
-`,
-  },
-  {
     slug: "quickbase-documents-attachments",
     title: "QuickBase Documents and Attachments: Keep Files on the Record, Not in a Chat Thread",
     date: "2026-12-03",
