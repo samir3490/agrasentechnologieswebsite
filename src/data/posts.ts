@@ -11,6 +11,31 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "quickbase-documents-attachments",
+    title: "QuickBase Documents and Attachments: Keep Files on the Record, Not in a Chat Thread",
+    date: "2026-12-03",
+    author: "Samir Agrawal",
+    category: "QuickBase",
+    image: "/blog/blog-qb-dashboards.jpg",
+    excerpt:
+      "Photos, PDFs, and signed forms belong on the QuickBase record. Here is how to design attachment workflows that people will actually follow.",
+    content: `
+<p>If the contract lives in email, the photo lives in a text thread, and the status lives in QuickBase, you do not have a system. You have a scavenger hunt with extra software.</p>
+<p><strong>QuickBase documents and attachments</strong> work when files are treated as part of the record — with who uploaded them, when, and why.</p>
+<h2>Put the File Where the Work Is</h2>
+<p>A job, vendor, or request should carry its photos, quotes, and signed PDFs. Users should not have to remember a folder naming scheme. If finding the latest drawing takes more than a few clicks, they will go back to chat.</p>
+<h2>Control What Can Be Uploaded</h2>
+<p>Not every table needs unrestricted file size. Define which roles can add or delete files, and whether a status change requires an attachment (a completion photo, a signed waiver). Optional attachments become optional compliance.</p>
+<h2>Versioning and "Latest" Discipline</h2>
+<p>People will upload File_FINAL_v7.pdf. Decide whether you keep versions on the record, archive superseded files, or point to an external document system for heavy CAD. QuickBase is excellent for operational packets; it is not always the right home for gigabytes of engineering files.</p>
+<h2>When to Integrate a Document Tool</h2>
+<p>If you already have a document library or e-signature vendor, connect it instead of duplicating. The QuickBase record should still show status and a link. The file system should not become a second tracker.</p>
+<h2>Agrasen Technologies Designs File Workflows Inside QuickBase</h2>
+<p>We put the documents on the records your team already opens. If files are the reason your process leaks into email, <a href="/contact">book a free workflow review</a> and we will map attachments, permissions, and any integration the process actually needs.</p>
+<p>A record without its files is only half a record.</p>
+`,
+  },
+  {
     slug: "migrating-spreadsheets-to-quickbase",
     title: "Migrating Spreadsheets to QuickBase Without Losing the History That Matters",
     date: "2026-11-26",
