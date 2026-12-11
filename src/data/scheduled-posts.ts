@@ -6,31 +6,6 @@ import { BlogPost } from "./posts";
  */
 export const scheduledPosts: BlogPost[] = [
   {
-    slug: "quickbase-user-onboarding",
-    title: "QuickBase User Onboarding: Adoption Is a Design Problem, Not a Training Video",
-    date: "2026-12-10",
-    author: "Samir Agrawal",
-    category: "QuickBase",
-    image: "/blog/blog-qb-roles.jpg",
-    excerpt:
-      "People abandon QuickBase apps that feel like someone else's database. Here is how to onboard users so the application becomes the way work gets done.",
-    content: `
-<p>Go-live is not adoption. Adoption is the week a new hire completes their first real request without pinging the person who "knows the app."</p>
-<p><strong>QuickBase user onboarding</strong> succeeds when the product is obvious for each role — and fails when everyone sees the builder's entire schema.</p>
-<h2>Give Each Role a Home Screen</h2>
-<p>A requester needs a button to start a request and a list of their items. An operator needs a queue. A manager needs aging and exceptions. If the first screen is a raw table, you have already lost the people you need most.</p>
-<h2>Train on the Job, Not on the Platform</h2>
-<p>Do not start with "here are all the tables." Start with one complete path: create, submit, get stuck, get unstuck. Record a five-minute clip per role. Keep a one-page cheat sheet in the app. Long classroom sessions decay faster than the process itself.</p>
-<h2>Name Things the Business Already Says</h2>
-<p>If the team says "job," do not label the table "Engagement Unit." Language is onboarding. Forms, statuses, and buttons should sound like the hallway conversation.</p>
-<h2>Staff the First Two Weeks</h2>
-<p>Someone has to answer "where did my record go?" in real time. A quiet launch dumps that load onto the loudest user, who will then invent a workaround. Office hours beat a forgotten FAQ page.</p>
-<h2>Agrasen Technologies Builds QuickBase Apps People Will Open</h2>
-<p>Role home screens, named fields, and a short onboarding path are part of the build — not a follow-up project. If your last app died in training, <a href="/services/quickbase-development">see our QuickBase development approach</a> or <a href="/contact">book a free review</a>.</p>
-<p>If users need a tour to complete the happy path, the app is not finished.</p>
-`,
-  },
-  {
     slug: "quickbase-app-performance",
     title: "QuickBase Performance: Why Apps Get Slow and What to Fix First",
     date: "2026-12-17",
