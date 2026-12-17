@@ -11,6 +11,31 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "quickbase-app-performance",
+    title: "QuickBase Performance: Why Apps Get Slow and What to Fix First",
+    date: "2026-12-17",
+    author: "Samir Agrawal",
+    category: "QuickBase",
+    image: "/blog/blog-qb-charts.jpg",
+    excerpt:
+      "Slow QuickBase apps are usually a design problem: too many formulas, too-wide reports, or relationships that were never modeled. Here is a practical order of attack.",
+    content: `
+<p>A QuickBase application that felt snappy at 2,000 records can crawl at 80,000 — not because the platform "doesn't scale," but because the app was designed like a spreadsheet with extra formulas.</p>
+<p><strong>QuickBase performance</strong> work starts with what the user is waiting on: a report, a form, a dashboard, or an automation.</p>
+<h2>Find the Slow Surface</h2>
+<p>Ask which screen people dread. Then look at that report's columns, filters, and summary fields. Wide reports that calculate across related tables on every load are the usual suspects. Dashboards that stack five heavy reports will feel broken even if each piece is "fine."</p>
+<h2>Formulas vs Stored Facts</h2>
+<p>Calculated fields are convenient and expensive when they fan out across large relationships. If a value is used for filtering or sorting all day, consider whether it should be written by an automation when the source changes instead of recalculated for every viewer.</p>
+<h2>Relationships Need Intent</h2>
+<p>Lookups and summaries are the point of QuickBase — until every table looks up everything from every parent. Model the relationships you query. Do not mirror Excel's "copy this column everywhere" habit inside the database.</p>
+<h2>Housekeeping That Pays Off</h2>
+<p>Archive completed records you no longer report on. Limit default reports to "open" and "this quarter." Give power users a separate heavy report instead of making it the home screen for everyone.</p>
+<h2>Agrasen Technologies Tunes and Rebuilds Slow QuickBase Apps</h2>
+<p>Sometimes the fix is a report. Sometimes the data model needs to be rebuilt. If your team waits on spinning screens, <a href="/contact">book a free 30-minute workflow review</a> and we will identify whether this is a tune-up or a redesign.</p>
+<p>Speed is a feature. Users will leave a slow system even when it is "correct."</p>
+`,
+  },
+  {
     slug: "quickbase-user-onboarding",
     title: "QuickBase User Onboarding: Adoption Is a Design Problem, Not a Training Video",
     date: "2026-12-10",
